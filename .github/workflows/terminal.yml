@@ -1,0 +1,30 @@
+name: Generate Developer Terminal
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - terminal.yml
+      - .github/workflows/terminal.yml
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate animated terminal
+        uses: williamzujkowski/svg-terminal@v1
+        with:
+          config: terminal.yml
+          output: terminal.svg
+          commit: true
+          commit-message: "chore: regenerate developer terminal"
