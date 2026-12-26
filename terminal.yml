@@ -10,7 +10,7 @@ window:
 terminal:
   prompt: "❯ "
   fontSize: 19
-  padding: 18
+  padding: 28
 
 effects:
   textGlow: false
