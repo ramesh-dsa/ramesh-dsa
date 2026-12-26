@@ -26,5 +26,23 @@ jobs:
         with:
           config: terminal.yml
           output: terminal.svg
-          commit: true
-          commit-message: "chore: regenerate developer terminal"
+          commit: false
+
+      - name: Verify generated SVG
+        run: |
+          test -s terminal.svg
+          ls -lh terminal.svg
+
+      - name: Commit and push SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add terminal.svg
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: regenerate developer terminal"
+            git push origin HEAD:main
+          fi
