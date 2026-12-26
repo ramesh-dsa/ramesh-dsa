@@ -1,0 +1,53 @@
+theme: catppuccin
+
+window:
+  title: "ramesh@github: ~"
+  width: 850
+  autoHeight: true
+  style: macos
+  borderRadius: 10
+
+terminal:
+  prompt: "❯ "
+  fontSize: 17
+  padding: 24
+
+effects:
+  textGlow: false
+  scanlines: false
+  vignette: false
+  shadow: false
+
+animation:
+  loop: true
+
+blocks:
+  - block: custom
+    config:
+      command: "whoami"
+      lines:
+        - "Ramesh"
+        - "Software Development Engineer"
+        - "Praskla Technology"
+
+  - block: custom
+    config:
+      command: "cat education.txt"
+      lines:
+        - "B.E. Computer Science Engineering"
+        - "Nandha College of Technology"
+
+  - block: custom
+    config:
+      command: "cat interests.txt"
+      lines:
+        - "Frontend engineering"
+        - "Web application development"
+        - "Software architecture"
+
+  - block: custom
+    config:
+      command: "cat learning.txt"
+      lines:
+        - "React"
+        - "Backend engineering fundamentals"
