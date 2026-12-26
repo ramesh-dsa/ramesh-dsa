@@ -14,6 +14,14 @@
   />
 </picture>
 
+<p align="center">
+  <img
+    src="./terminal.svg"
+    width="100%"
+    alt="About Ramesh — Animated developer terminal"
+  />
+</p>
+
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
