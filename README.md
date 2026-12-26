@@ -1,6 +1,22 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
+    srcset="./signature-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./signature-light.svg"
+  />
+  <img
+    width="100%"
+    alt="Ramesh — Software Development Engineer at Praskla Technology"
+    src="./signature-dark.svg"
+  />
+</picture>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/ramesh-dsa/ramesh-dsa/output/snake-dark.svg"
   />
   <source
