@@ -6,11 +6,13 @@ window:
   autoHeight: true
   style: macos
   borderRadius: 18
+  titleBarHeight: 36
 
 terminal:
   prompt: "❯ "
   fontSize: 19
-  padding: 28
+  padding: 24
+  paddingTop: 60
 
 effects:
   textGlow: false
