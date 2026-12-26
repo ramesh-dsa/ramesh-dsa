@@ -1,3 +1,5 @@
+<!-- Signature Header -->
+
 <p align="center">
   <picture>
     <source
@@ -16,6 +18,8 @@
   </picture>
 </p>
 
+<!-- Developer Terminal -->
+
 <p align="center">
   <img
     src="./terminal.svg"
@@ -23,6 +27,30 @@
     alt="About Ramesh — Animated developer terminal"
   />
 </p>
+
+<!-- Professional Experience -->
+
+## Professional Experience
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./experience-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="./experience-light.svg"
+    />
+    <img
+      width="100%"
+      alt="Software Development Engineer at Praskla Technology and Java Development Intern at CODSOFT"
+      src="./experience-dark.svg"
+    />
+  </picture>
+</p>
+
+<!-- Contribution Snake -->
 
 <p align="center">
   <picture>
