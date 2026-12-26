@@ -5,14 +5,14 @@ window:
   width: 680
   autoHeight: true
   style: macos
-  borderRadius: 18
+  borderRadius: 14
   titleBarHeight: 36
 
 terminal:
   prompt: "❯ "
   fontSize: 19
-  padding: 24
-  paddingTop: 60
+  padding: 18
+  paddingTop: 46
 
 effects:
   textGlow: false
