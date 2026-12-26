@@ -1,16 +1,16 @@
-theme: catppuccin
+theme: dracula
 
 window:
   title: "ramesh@github: ~"
-  width: 850
+  width: 760
   autoHeight: true
   style: macos
-  borderRadius: 10
+  borderRadius: 12
 
 terminal:
   prompt: "❯ "
-  fontSize: 17
-  padding: 24
+  fontSize: 18
+  padding: 20
 
 effects:
   textGlow: false
@@ -39,7 +39,7 @@ blocks:
 
   - block: custom
     config:
-      command: "cat interests.txt"
+      command: "cat focus.txt"
       lines:
         - "Frontend engineering"
         - "Web application development"
@@ -51,3 +51,10 @@ blocks:
       lines:
         - "React"
         - "Backend engineering fundamentals"
+
+  - block: custom
+    config:
+      command: "cat links.txt"
+      lines:
+        - "GitHub   → @ramesh-dsa"
+        - "LinkedIn → /in/ramesh-dsa"
