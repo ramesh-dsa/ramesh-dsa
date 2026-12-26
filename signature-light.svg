@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-labelledby="title desc">
+  <title id="title">Ramesh | Software Development Engineer at Praskla Technology</title>
+  <desc id="desc">An original three-piece R monogram gently separates and reassembles beside the developer name.</desc>
+  <style>
+    .name { font-family: Arial, Helvetica, sans-serif; font-size: 94px; font-weight: 700; letter-spacing: -5px; }
+    .role { font-family: Arial, Helvetica, sans-serif; font-size: 27px; font-weight: 400; letter-spacing: -0.5px; }
+    .company { font-family: Arial, Helvetica, sans-serif; font-size: 22px; font-weight: 400; }
+    .handle { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; font-size: 18px; }
+    .stem { animation: stem 9s cubic-bezier(.65,0,.2,1) infinite; }
+    .bowl { animation: bowl 9s cubic-bezier(.65,0,.2,1) infinite; }
+    .leg { animation: leg 9s cubic-bezier(.65,0,.2,1) infinite; }
+    @keyframes stem { 0%, 64%, 100% { transform: translate(0,0); } 78% { transform: translate(-13px,0); } }
+    @keyframes bowl { 0%, 64%, 100% { transform: translate(0,0); } 78% { transform: translate(12px,-10px); } }
+    @keyframes leg { 0%, 64%, 100% { transform: translate(0,0); } 78% { transform: translate(10px,12px); } }
+    @media (prefers-reduced-motion: reduce) { .stem, .bowl, .leg { animation: none; } }
+  </style>
+  <text x="34" y="42" class="handle" fill="#59636e">@ramesh-dsa</text>
+  <text x="27" y="135" class="name" fill="#1f2328">Ramesh</text>
+  <text x="34" y="183" class="role" fill="#1f2328">Software Development Engineer</text>
+  <text x="34" y="219" class="company" fill="#59636e">Praskla Technology</text>
+  <g transform="translate(731 43)">
+    <g class="stem"><path d="M0 0 H38 V166 H0 Z" fill="#1f2328"/></g>
+    <g class="bowl"><path d="M46 0 H102 C140 0 162 21 162 55 C162 89 140 108 102 108 H46 V74 H101 C116 74 125 67 125 55 C125 42 116 35 101 35 H46 Z" fill="#943770"/></g>
+    <g class="leg"><path d="M63 116 H110 L162 166 H112 Z" fill="#a54a83"/></g>
+  </g>
+</svg>
