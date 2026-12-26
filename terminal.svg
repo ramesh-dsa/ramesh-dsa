@@ -1,4 +1,4 @@
-<svg width="680" height="535" viewBox="0 0 680 535" xmlns="http://www.w3.org/2000/svg"
+<svg width="680" height="555" viewBox="0 0 680 555" xmlns="http://www.w3.org/2000/svg"
   role="img" aria-label="Animated terminal showing: whoami, cat education.txt, cat focus.txt, cat exploring.txt">
   <title>Animated terminal showing: whoami, cat education.txt, cat focus.txt, cat exploring.txt</title>
   <desc>❯ whoami
@@ -48,13 +48,13 @@ Backend engineering fundamentals</desc>
     
     
     <clipPath id="terminalViewport">
-      <rect x="0" y="40" width="680" height="495"/>
+      <rect x="0" y="40" width="680" height="515"/>
     </clipPath>
   </defs>
 
   <g>
     
-    <rect x="0" y="0" width="680" height="535"
+    <rect x="0" y="0" width="680" height="555"
           rx="18" ry="18"
           fill="#0a0e27"/>
     
@@ -64,9 +64,9 @@ Backend engineering fundamentals</desc>
     <rect x="0" y="16" width="680" height="16"
           fill="#151b2e"/>
     <g id="window-controls">
-      <circle cx="20" cy="16" r="6" fill="#ff5f57" stroke="rgba(0,0,0,0.18)" stroke-width="0.5"/>
-      <circle cx="40" cy="16" r="6" fill="#ffbd2e" stroke="rgba(0,0,0,0.18)" stroke-width="0.5"/>
-      <circle cx="60" cy="16" r="6" fill="#28ca42" stroke="rgba(0,0,0,0.18)" stroke-width="0.5"/>
+      <circle cx="30" cy="16" r="6" fill="#ff5f57" stroke="rgba(0,0,0,0.18)" stroke-width="0.5"/>
+      <circle cx="50" cy="16" r="6" fill="#ffbd2e" stroke="rgba(0,0,0,0.18)" stroke-width="0.5"/>
+      <circle cx="70" cy="16" r="6" fill="#28ca42" stroke="rgba(0,0,0,0.18)" stroke-width="0.5"/>
     </g>
     <text x="340" y="24.55"
           font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Helvetica, Arial, sans-serif" font-size="13"
@@ -75,9 +75,9 @@ Backend engineering fundamentals</desc>
     </text>
     
     <rect x="0" y="40" width="680"
-          height="495" fill="#0a0e27"/>
+          height="515" fill="#0a0e27"/>
     <g clip-path="url(#terminalViewport)">
-      <g id="scrollContainer" transform="translate(18, 54)">
+      <g id="scrollContainer" transform="translate(28, 54)">
         
         
     <g transform="translate(0, 0)">
