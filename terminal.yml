@@ -1,16 +1,16 @@
 theme: dracula
 
 window:
-  title: "ramesh@github: ~"
-  width: 760
+  title: "ramesh@profile: ~"
+  width: 680
   autoHeight: true
   style: macos
-  borderRadius: 12
+  borderRadius: 18
 
 terminal:
   prompt: "❯ "
-  fontSize: 18
-  padding: 20
+  fontSize: 19
+  padding: 18
 
 effects:
   textGlow: false
@@ -43,18 +43,10 @@ blocks:
       lines:
         - "Frontend engineering"
         - "Web application development"
-        - "Software architecture"
 
   - block: custom
     config:
-      command: "cat learning.txt"
+      command: "cat exploring.txt"
       lines:
         - "React"
         - "Backend engineering fundamentals"
-
-  - block: custom
-    config:
-      command: "cat links.txt"
-      lines:
-        - "GitHub   → @ramesh-dsa"
-        - "LinkedIn → /in/ramesh-dsa"
